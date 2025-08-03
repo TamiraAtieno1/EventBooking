@@ -1,0 +1,50 @@
+# Python
+*.pyc
+__pycache__/
+.Python
+env/
+venv/
+lib/
+lib64/
+bin/
+include/
+share/
+pip-log.log
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+.mypy_cache/
+.pytype/
+htmlcov/
+.ipynb_checkpoints
+.ruff_cache/
+
+# Django-specific
+*.log
+*.pot
+*.mo
+*.prof
+db.sqlite3          # SQLite database file
+media/              # User-uploaded files (if you serve them locally)
+
+# Environment variables
+.env                # Local environment variables
+.env.*local         # Specific local overrides
+
+# IDEs
+.idea/              # PyCharm/IntelliJ
+.vscode/            # VS Code
+*.sublime-project
+*.sublime-workspace
+.project
+.settings/
+.dmrc
+*.iml
+
+# OS generated files
+.DS_Store           # macOS
+.Trashes            # macOS
+Thumbs.db           # Windows
